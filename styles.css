@@ -25,6 +25,7 @@ h1{margin:0 0 2px;font-size:2.1rem;font-weight:600;line-height:1.25;letter-spaci
 .lab-name{margin:0 0 25px;color:#575757;font-size:.82rem;font-weight:700;letter-spacing:.08em;line-height:1.4;text-transform:uppercase}
 .intro-lede{max-width:940px;margin-bottom:13px;font-size:1.2rem;line-height:1.6}
 .intro-body{max-width:940px;margin-bottom:26px;color:#585858;font-size:1rem}
+.intro-body strong{color:var(--ink);font-weight:700}
 .topic-row{display:flex;flex-wrap:wrap;gap:0;margin-top:31px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#555;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .topic-row span:not(:last-child):after{content:"·";margin:0 19px;color:#aaa}
 .section-heading{margin-bottom:24px}
@@ -52,14 +53,13 @@ img.portrait{filter:none}
 .section-heading-inline{display:flex;justify-content:space-between;align-items:start;gap:25px}
 .text-link{font-size:.84rem;text-decoration:none;white-space:nowrap}
 .text-link:hover{text-decoration:underline}
-.publication-note{margin:0 0 15px;color:#777;font-size:.82rem}
-.pub-year{display:grid;grid-template-columns:80px minmax(0,1fr);gap:28px;padding:18px 0;border-top:1px solid var(--line)}
+.pub-year{display:grid;grid-template-columns:80px minmax(0,1fr);gap:28px;padding:12px 0;border-top:1px solid var(--line)}
 .pub-year>h3{margin:0;font-size:1rem;font-weight:700}
 .pub-group{min-width:0}
-.pub-type{margin:0 0 9px;color:#777;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-.pub-type-spaced{margin-top:18px}
-.pub-item{padding:0 0 16px}
-.pub-item+.pub-item{padding-top:13px;border-top:1px solid #f0f0f0}
+.pub-type{margin:0 0 5px;color:#777;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.pub-type-spaced{margin-top:12px}
+.pub-item{padding:0 0 10px}
+.pub-item+.pub-item{padding-top:9px;border-top:1px solid #f0f0f0}
 .pub-item:last-child{padding-bottom:0}
 .pub-item h4{margin:0 0 3px;font-size:.94rem;font-weight:700;line-height:1.4}
 .pub-item p{margin:0;color:#565656;font-size:.86rem;line-height:1.45}
