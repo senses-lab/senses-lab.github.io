@@ -1,14 +1,100 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Senses Lab</title>
-  </head>
-  <body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="SENSES Lab studies observability, active sensing, control, and autonomous systems, with applications in quadrotor navigation and search.">
+  <title>SENSES Lab — Sensing, Control & Autonomous Systems</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="site-shell">
+    <aside class="sidebar" aria-label="Site navigation">
+      <a class="brand" href="#about" aria-label="SENSES Lab, back to top">
+        <span class="brand-crop"><img src="assets/senses-logo.png" alt="SENSES Lab — Sensing Enabled Navigation and Search in Embodied Systems Laboratory"></span>
+      </a>
+      <nav class="section-nav" aria-label="Sections">
+        <a href="#about" class="nav-link active" aria-current="location">About</a>
+        <a href="#people" class="nav-link">People</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#teaching" class="nav-link">Teaching</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </aside>
+
     <main>
-      <!-- Replace this section with your lab content. -->
-      <h1>Hello world</h1>
+      <section class="section intro-section" id="about" aria-labelledby="about-title">
+        <div class="section-inner intro-inner">
+          <h1 id="about-title">SENSES Lab</h1>
+          <p class="lab-name">Sensing Enabled Navigation and Search in Embodied Systems Laboratory</p>
+          <p class="intro-lede">We study observability and active sensing in dynamical systems, with a focus on autonomous quadrotor navigation and search.</p>
+          <p class="intro-body">Our research connects control theory and estimation with sensing problems in embodied systems. Current work includes AASM.</p>
+          <div class="topic-row"><span>Control theory</span><span>Observability</span><span>Quadrotor systems</span></div>
+        </div>
+      </section>
+
+      <section class="section people-section" id="people" aria-labelledby="people-title">
+        <div class="section-inner">
+          <div class="section-heading"><h2 id="people-title">People</h2></div>
+          <div class="people-grid">
+            <article class="person-card"><div class="portrait" aria-hidden="true"></div><h3>Burak Boyacıoğlu, PhD</h3><p class="person-label">Group leader</p><p>Control theory, observability, and active sensing</p><a class="person-link" href="https://scholar.google.com/citations?user=9_-KjvEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></article>
+            <article class="person-card"><div class="portrait" aria-hidden="true"></div><h3>Ömer Faruk Köklükaya</h3><p class="person-label">MSc student</p><p>Robotics MSc program</p><p class="person-note">Co-advised with Mustafa Mert Ankarali, PhD</p></article>
+            <article class="person-card"><div class="portrait" aria-hidden="true"></div><h3>Tarık Ziya İnci</h3><p class="person-label">BSc student</p><p>Astronautical Engineering · İTÜ</p></article>
+            <article class="person-card"><img class="portrait" src="assets/eray-arslan.png" alt="Eray Arslan" loading="lazy" decoding="async"><h3>Eray Arslan</h3><p class="person-label">BSc student</p><p>Mechanical Engineering · ODTÜ</p><div class="person-links"><a href="https://www.linkedin.com/in/eray-arslan-a6095a343" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/e-arsln" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:arslan.eray@metu.edu.tr">Email</a></div></article>
+            <article class="person-card"><img class="portrait" src="assets/emre-sarikaya.jpg" alt="Emre Sarıkaya" loading="lazy" decoding="async"><h3>Emre Sarıkaya</h3><p class="person-label">BSc student</p><p>Aerospace Engineering · ODTÜ</p><div class="person-links"><a href="https://www.linkedin.com/in/emre-sarıkaya-046b58282" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:emre.sarikaya@metu.edu.tr">Email</a></div></article>
+            <article class="person-card"><img class="portrait" src="assets/baris-cetinkaya.jpg" alt="Barış Çetinkaya" loading="lazy" decoding="async"><h3>Barış Çetinkaya</h3><p class="person-label">BSc student</p><p>Electrical &amp; Electronics Engineering · ODTÜ</p><div class="person-links"><a href="https://www.linkedin.com/in/barış-çetinkaya-ab3aa4346" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></article>
+            <article class="person-card"><div class="portrait" aria-hidden="true"></div><h3>Ahmet Eren Yakut</h3><p class="person-label">BSc student</p><p>Aerospace Engineering · ODTÜ</p></article>
+            <article class="person-card"><div class="portrait" aria-hidden="true"></div><h3>Arda Kılınç</h3><p class="person-label">BSc student</p><p>Computer Engineering · ODTÜ</p></article>
+          </div>
+          <div class="former-members"><h3>Former members</h3><p><strong>Ali Hakan Yıldız</strong><span>Undergraduate Research Intern · Control and Automation Engineering, İTÜ</span></p></div>
+          <div class="join-panel"><h3>Join us</h3><p>Undergraduate recruitment is planned for the fall and spring semesters and the ROMER summer internship period. Prospective MSc and PhD students are welcome to discuss research opportunities throughout the year.</p><p>Interested students can email <a href="mailto:bycgl@metu.edu.tr?subject=SENSES%20Lab%20research%20inquiry">bycgl@metu.edu.tr</a> with a short CV and a description of their interests.</p></div>
+        </div>
+      </section>
+
+      <section class="section publications-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-inner">
+          <div class="section-heading section-heading-inline"><div><h2 id="publications-title">Publications</h2><p>Research by group members, including work preceding the founding of SENSES Lab.</p></div><a class="text-link" href="https://scholar.google.com/citations?user=9_-KjvEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></div>
+          <p class="publication-note">Accepted and published work is listed by year. A current submission appears separately below.</p>
+
+          <div class="pub-year"><h3>2027</h3><div class="pub-group"><p class="pub-type">Conference paper · Accepted</p><article class="pub-item"><h4>Switching Structure and Finite-Event Optima for One-Orbit Minimum-Fuel In-Plane HCW Maneuvers</h4><p>Inci, T. and Boyacioglu, B.</p><p class="pub-venue">37th AAS/AIAA Space Mechanics Meeting, New Orleans</p></article></div></div>
+
+          <div class="pub-year"><h3>2026</h3><div class="pub-group"><p class="pub-type">Conference paper</p><article class="pub-item"><h4>Closed-loop State Estimation from Spiking-neuron Populations</h4><p>Goral, E., Boyacioglu, B., and Uyanik, I.</p><p class="pub-venue">23rd IFAC World Congress, Busan</p></article><p class="pub-type pub-type-spaced">Conference abstract</p><article class="pub-item"><h4>Closed-loop Neural Encoding and Estimation with Spiking-neuron Populations</h4><p>Goral, E., Boyacioglu, B., and Uyanik, I.</p><p class="pub-venue">FENS Forum, Barcelona</p></article></div></div>
+
+          <div class="pub-year"><h3>2025</h3><div class="pub-group"><p class="pub-type">Journal article</p><article class="pub-item"><h4>Duality of Stochastic Observability and Constructability and Links to Fisher Information</h4><p>Boyacioglu, B. and van Breugel, F.</p><p class="pub-venue">IEEE Control Systems Letters, 8, 3458–3463</p><a href="https://doi.org/10.1109/LCSYS.2025.3547297" target="_blank" rel="noopener noreferrer">DOI</a></article><p class="pub-type pub-type-spaced">Conference abstract</p><article class="pub-item"><h4>A Computational Framework for Decoding Active Sensing</h4><p>Cellini, B., Boyacioglu, B., Stupski, D., and van Breugel, F.</p><p class="pub-venue">COSYNE, Montreal · Selected for oral presentation</p></article></div></div>
+
+          <div class="pub-year"><h3>2024</h3><div class="pub-group"><p class="pub-type">Conference paper</p><article class="pub-item"><h4>Sensor Placement for Flapping Wing Model Using Stochastic Observability Gramians</h4><p>Boyacioglu, B., Babaei, M., Mamo, A., Bergbreiter, S., Daniel, T., and Morgansen, K.</p><p class="pub-venue">American Control Conference, Toronto</p><a href="https://doi.org/10.23919/ACC60939.2024.10644510" target="_blank" rel="noopener noreferrer">DOI</a></article></div></div>
+
+          <div class="pub-year"><h3>2023</h3><div class="pub-group"><p class="pub-type">Journal article</p><article class="pub-item"><h4>Neural-Inspired Measurement Observability</h4><p>Boyacioglu, B., Schwarze, A., Brunton, B., and Morgansen, K.</p><p class="pub-venue">Journal of Guidance, Control, and Dynamics, 46(7), 1378–1389</p><a href="https://doi.org/10.2514/1.G006936" target="_blank" rel="noopener noreferrer">DOI</a></article><p class="pub-type pub-type-spaced">Conference papers</p><article class="pub-item"><h4>Empirical Individual State Observability</h4><p>Cellini, B., Boyacioglu, B., and van Breugel, F.</p><p class="pub-venue">IEEE Conference on Decision and Control, Singapore</p><a href="https://doi.org/10.1109/CDC49753.2023.10383812" target="_blank" rel="noopener noreferrer">DOI</a></article><article class="pub-item"><h4>Nonlinear Estimation of Rigid Body Inertial Parameters</h4><p>Boyacioglu, B., Sandursky, D., and Morgansen, K.</p><p class="pub-venue">AIAA SciTech Forum, Washington, D.C.</p><a href="https://doi.org/10.2514/6.2023-1809" target="_blank" rel="noopener noreferrer">DOI</a></article></div></div>
+
+          <div class="pub-year"><h3>2021</h3><div class="pub-group"><p class="pub-type">Conference paper</p><article class="pub-item"><h4>Bioinspired Observability Analysis Tools for Deterministic Systems with Memory in Flight Applications</h4><p>Boyacioglu, B. and Morgansen, K.</p><p class="pub-venue">AIAA SciTech Forum</p><a href="https://doi.org/10.2514/6.2021-1679" target="_blank" rel="noopener noreferrer">DOI</a></article></div></div>
+
+          <div class="pub-year"><h3>2019</h3><div class="pub-group"><p class="pub-type">Conference paper</p><article class="pub-item"><h4>Towards Auto-tuning of Kalman Filters for Underwater Gliders based on Consistency Metrics</h4><p>Levi, C. and Boyacioglu, B. (equal contribution), Webster, S., Van Uffelen, L., and Morgansen, K.</p><p class="pub-venue">OCEANS, Seattle</p><a href="https://doi.org/10.23919/OCEANS40490.2019.8962573" target="_blank" rel="noopener noreferrer">DOI</a></article></div></div>
+
+        </div>
+      </section>
+
+      <section class="section teaching-section" id="teaching" aria-labelledby="teaching-title">
+        <div class="section-inner"><div class="section-heading"><h2 id="teaching-title">Teaching</h2><p>Courses taught or planned by Burak Boyacıoğlu, PhD.</p></div>
+          <div class="course-list">
+            <div class="course course-planned"><span>Spring 2027 <em>Planned</em></span><strong>Robust Control in Aerospace Systems</strong><span>METU</span></div>
+            <div class="course"><span>Fall 2026</span><strong>Automatic Control II</strong><span>METU</span></div>
+            <div class="course"><span>Fall 2025</span><strong>Robust Control in Aerospace Systems</strong><span>METU</span></div>
+            <div class="course"><span>Fall 2025</span><strong>Automatic Control II</strong><span>METU</span></div>
+            <div class="course"><span>Spring 2025</span><strong>Digital Control Design</strong><span>İTÜ</span></div>
+            <div class="course"><span>Winter 2024</span><strong>Linear Systems Theory</strong><span>University of Washington</span></div>
+            <div class="course"><span>Winter 2022</span><strong>Linear Systems Theory <small>Co-taught with Dan Calderone</small></strong><span>University of Washington</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-inner contact-inner"><h2 id="contact-title">Contact</h2><p>For research, collaboration, or student inquiries, contact Burak Boyacıoğlu, PhD.</p><p><a class="contact-email" href="mailto:bycgl@metu.edu.tr">bycgl@metu.edu.tr</a></p><p>SENSES Lab · METU ROMER · Ankara, Türkiye</p></div>
+      </section>
+      <footer class="site-footer"><span>© 2026 SENSES Lab</span><span>Sensing Enabled Navigation and Search in Embodied Systems Laboratory</span></footer>
     </main>
-  </body>
+  </div>
+</body>
 </html>
