@@ -33,7 +33,7 @@ h1{margin:0 0 2px;font-size:2.1rem;font-weight:600;line-height:1.25;letter-spaci
 .people-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:42px 24px;padding:6px 0 8px}
 .person-card{text-align:center;min-width:0}
 .portrait{display:block;width:145px;height:145px;margin:0 auto 15px;border:1px solid #ddd;border-radius:50%;background:#f1f1f1;object-fit:cover;object-position:center 28%}
-img.portrait{filter:grayscale(100%)}
+img.portrait{filter:none}
 .person-card h3{margin:0 0 4px;font-size:1rem;font-weight:700;line-height:1.35}
 .person-card .person-label{margin:0 0 5px;color:#555;font-size:.9rem}
 .person-card p:not(.person-label){margin:0;color:var(--muted);font-size:.82rem;line-height:1.4}
